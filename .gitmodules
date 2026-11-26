@@ -5,3 +5,6 @@
 [submodule "visATC"]
 	path = visATC
 	url = https://github.com/jnm212/visatc
+[submodule "visNICE"]
+	path = visNICE
+	url = https://github.com/jnm212/visnice
